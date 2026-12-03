@@ -8,7 +8,7 @@ Sou um desenvolvedor em formação focado em desenvolvimento web. Gosto de trans
 
 - 🏫 Estudante do Ensino Médio Técnico em Informática no **IFRO**.
 - 💻 **Setup:** CachyOS (Arch Linux) + KDE Plasma.
-- 🎯 **Foco Atual:** JavaScript, Bancos de Dados.
+- 🎯 **Foco Atual:** HTML, CSS,  Bancos de Dados.
 
 ---
 
