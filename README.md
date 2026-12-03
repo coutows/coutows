@@ -7,7 +7,7 @@
 Sou um desenvolvedor em formação focado em desenvolvimento web. Gosto de transformar conhecimento em código através de projetos práticos e funcionais.
 
 - 🏫 Estudante do Ensino Médio Técnico em Informática no **IFRO**.
-- 💻 **Setup:** CachyOS (Arch Linux) + KDE Plasma.
+- 💻 **Setup:** Windows 11
 - 🎯 **Foco Atual:** HTML, CSS,  Bancos de Dados.
 
 ---
